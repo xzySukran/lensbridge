@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://lensbridge.system-project.workers.dev"><img alt="Software" src="https://img.shields.io/badge/software-v2.0.0-4fd1a5?style=flat-square&labelColor=14181e"></a>
   <a href="https://lensbridge-cam.system-project.workers.dev"><img alt="Web kamera" src="https://img.shields.io/badge/web%20kamera-v1.5.0-4fd1a5?style=flat-square&labelColor=14181e"></a>
-  <a href="https://lensbridge.system-project.workers.dev"><img alt="Web unduh" src="https://img.shields.io/badge/web%20unduh-v1.2.0-4fd1a5?style=flat-square&labelColor=14181e"></a>
+  <a href="https://lensbridge.system-project.workers.dev"><img alt="Web unduh" src="https://img.shields.io/badge/web%20unduh-v1.2.1-4fd1a5?style=flat-square&labelColor=14181e"></a>
   <img alt="Windows 11" src="https://img.shields.io/badge/Windows-11-8b95a3?style=flat-square&labelColor=14181e">
   <img alt="iOS Safari" src="https://img.shields.io/badge/iOS-15%2B%20Safari-8b95a3?style=flat-square&labelColor=14181e">
 </p>
