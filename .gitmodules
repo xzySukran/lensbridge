@@ -1,0 +1,12 @@
+[submodule "iphone-web"]
+	path = iphone-web
+	url = ../lensbridge-iphone-web.git
+	branch = main
+[submodule "download-web"]
+	path = download-web
+	url = ../lensbridge-download-web.git
+	branch = main
+[submodule "system"]
+	path = system
+	url = ../lensbridge-system.git
+	branch = main

@@ -1,0 +1,22 @@
+# Repo induk: setiap hari (atau manual) memperbarui penunjuk submodule ke commit
+# terbaru dari lensbridge-iphone-web, lensbridge-download-web dan lensbridge-system.
+# Repo induk TIDAK men-deploy apa pun; deploy dilakukan oleh repo masing-masing.
+name: sync-submodules
+on:
+  schedule: [{ cron: "17 21 * * *" }]   # 04:17 WIB
+  workflow_dispatch:
+permissions: { contents: write }
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { submodules: true }
+      - run: |
+          git submodule update --remote
+          git add iphone-web download-web system
+          if git diff --cached --quiet; then echo "up to date"; exit 0; fi
+          git config user.name lensbridge-sync
+          git config user.email sync@users.noreply.github.com
+          git commit -m "sync submodules"
+          git push
