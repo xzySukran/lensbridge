@@ -16,7 +16,9 @@ jobs:
           git submodule update --remote
           git add iphone-web download-web system
           if git diff --cached --quiet; then echo "up to date"; exit 0; fi
-          git config user.name lensbridge-sync
-          git config user.email sync@users.noreply.github.com
+          # Commit atas nama pemilik repo (akun yang menjalankan workflow), bukan akun
+          # orang lain: email <id>+<nama>@users.noreply.github.com milik akun itu sendiri.
+          git config user.name "${{ github.actor }}"
+          git config user.email "${{ github.actor_id }}+${{ github.actor }}@users.noreply.github.com"
           git commit -m "sync submodules"
           git push
